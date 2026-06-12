@@ -42,7 +42,7 @@
 | Project | What it is | Links |
 |---|---|---|
 | 🛡️ **TrustLink** | Full-stack identity verification product — JWT auth, PostgreSQL, AI OCR + face matching, signed QR reports, admin panel | [Live Product](https://trustlink-app-bubs.onrender.com/) · [Landing](https://manideep-2006.github.io/trustlink_landing/) · [Code](https://github.com/MANIDEEP-2006/trustlink-app) |
-| 🌾 **GreenCrop** | ML crop yield prediction on 10,000+ row datasets — Random Forest, ~18% accuracy boost | [Code](https://github.com/MANIDEEP-2006/green-crop-yeild-detection) |
+| 🌾 **GreenCrop** | ML crop yield prediction on 10,000+ row datasets — Random Forest, ~18% accuracy boost | [Code](https://github.com/MANIDEEP-2006/green-crop-yield-detection) |
 | 📊 **Sales Analytics Dashboard** | Multi-page Power BI dashboard — 5+ data sources, DAX, −40% reporting effort | [Code](https://github.com/MANIDEEP-2006/business-sales-dashboard) |
 | 🌐 **Portfolio** | Animated 3D portfolio — pure HTML/CSS/JS, voice intro, particle background | [Live](https://manideep-2006.github.io/my-portfolio/) · [Code](https://github.com/MANIDEEP-2006/my-portfolio) |
 
