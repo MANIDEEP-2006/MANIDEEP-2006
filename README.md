@@ -4,6 +4,7 @@
 <p align="center">
   <a href="https://manideep-2006.github.io/my-portfolio/"><img src="https://img.shields.io/badge/🌐_Portfolio-6366f1?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://trustlink-app-bubs.onrender.com/"><img src="https://img.shields.io/badge/🛡️_TrustLink_Product-0ea5e9?style=for-the-badge" alt="TrustLink"></a>
+  <a href="https://green-crop-yield-detection.onrender.com/"><img src="https://img.shields.io/badge/🌾_GreenCrop_App-16a34a?style=for-the-badge" alt="GreenCrop"></a>
   <a href="https://linkedin.com/in/b-sai-kiran-manideep-62716a317"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:manideep1716@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -14,7 +15,7 @@
 
 - 🎓 B.Tech CSE (Data Science) @ **Vignan Institute of Information Technology**, Visakhapatnam — Class of 2028
 - 🛡️ Built & deployed **[TrustLink](https://trustlink-app-bubs.onrender.com/)** — a full-stack identity verification product (Express + PostgreSQL + in-browser AI OCR & face matching)
-- 🌾 Created **GreenCrop** — ML pipeline for crop yield prediction (+18% accuracy via feature engineering)
+- 🌾 Created **[GreenCrop 2.0](https://green-crop-yield-detection.onrender.com/)** — live full-stack app: regression yield prediction (6 crops) + AI leaf health scanner
 - 📊 Designed **Power BI sales dashboards** that cut reporting effort by ~40%
 - ⭐ **2★ CodeChef** · 30+ contests across CodeChef, LeetCode & HackerRank
 - 💼 **Open to AI / Data Science / SDE internships**
@@ -42,7 +43,7 @@
 | Project | What it is | Links |
 |---|---|---|
 | 🛡️ **TrustLink** | Full-stack identity verification product — JWT auth, PostgreSQL, AI OCR + face matching, signed QR reports, admin panel | [Live Product](https://trustlink-app-bubs.onrender.com/) · [Landing](https://manideep-2006.github.io/trustlink_landing/) · [Code](https://github.com/MANIDEEP-2006/trustlink-app) |
-| 🌾 **GreenCrop** | ML crop yield prediction on 10,000+ row datasets — Random Forest, ~18% accuracy boost | [Code](https://github.com/MANIDEEP-2006/green-crop-yield-detection) |
+| 🌾 **GreenCrop 2.0** | Live full-stack app — regression yield model (6 crops), AI leaf health scanner, PostgreSQL + JWT | [Live App](https://green-crop-yield-detection.onrender.com/) · [Code](https://github.com/MANIDEEP-2006/green-crop-yield-detection) |
 | 📊 **Sales Analytics Dashboard** | Multi-page Power BI dashboard — 5+ data sources, DAX, −40% reporting effort | [Code](https://github.com/MANIDEEP-2006/business-sales-dashboard) |
 | 🌐 **Portfolio** | Animated 3D portfolio — pure HTML/CSS/JS, voice intro, particle background | [Live](https://manideep-2006.github.io/my-portfolio/) · [Code](https://github.com/MANIDEEP-2006/my-portfolio) |
 
